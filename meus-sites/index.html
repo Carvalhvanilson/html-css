@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="Um quiz interativo para testar os seus conhecimentos">
+     <title>Quiz para programadores</title>
+     <link rel="stylesheet" href="style.css"
+</head>
+
+<body>
+     <header>
+          <h1>Quiz interativo para programadores</h1>
+          <p>Testes os seus conhecimentos em programação veja qual pontuação voçê consegue fazer!</p>
+     </header>
+     <main>
+          <!--Introdução-->
+          <section>
+               <h2>Sobre esse quiz</h2>
+               <p><strong>Esse quiz</strong> foi desenvolvimento para testa seus conhecimentos <em>linguagens em programação,</em> conceitos básicos e mais</p>
+               <p>voçê encontrá  diferentes tipos de perguntad, incluindo
+               múltiplas escolhas, textos e pergunta de data. Desafie-se
+               com este quis
+               </p>
+               <p>Você poderá encontrar alguns acrônimos como <abbr title="hyperText Markup language"> HTml</abbr> e <abbr title="cascading style sheets">Css</abbr> que são comumente usados em questões relacionadas ao desenvolvimento web</p>
+          </section>
+          <!---Pergunta 1 e múltiplas escolhas-->
+          <selection>
+               <h2>Pergunta 1: Qual linguagem é usada para estrutura página web</h2>
+               <form>
+                    <input type="radio" value="Python" id="p1a" name="pergunta1">
+                    <label for="p1a">Python</label> <br>
+                     <input type="radio" value="Javascript" id="p1b" name="pergunta1">
+                    <label for="p1b">Javascript</label><br>
+                    <input type="radio" value="Ruby" id="p1c" name="pergunta1">
+                    <label for="p1c">Ruby</label><br>
+                     <input type="radio" value="HTML" id="p1d" name="pergunta1">
+                    <label for="p1d">HTML</label><br>
+               </form>
+               
+               
+          </selection>
+          <selection>
+               <!----Pergunta 2.texto-->
+               <h2>Pergunta 2. na URL http://www.google.com o trecho"google" é o _______</h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite a sua resposta">
+                </form>
+          </selection>
+          <!----Pergunta 3:senha------>
+          <selection>
+               <h2> Pergunta 3:Escreva um exemplo de Senha forte</h2>
+               <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite uma Senha">
+               </form>
+          </selection>
+          <!----Pergunta 4 data-->
+          <selection>
+               <h2>Pergunta 4: em que ano HTML lançou sua primeira versão</h2>
+               <form>
+                    <input type="date" id="p4" name="pergunta4">
+               </form>
+          </selection>
+          <!-----Formato 5 seleção múltiplass-->
+          <selection>
+               <h2>Pergunta 5: Quais dessas tecnologias são consideradas linguagem de programação</h2>
+               <form>
+                    <input type="checkbox" id="p5a" name="pergunta5" value="Javascript">
+                    <label for="p5a"> javascript</label>
+                     <input type="checkbox" id="p5a" name="pergunta5" value="JHTML">
+                    <label for="p5a"> HTML</label>
+                     <input type="checkbox" id="p5a" name="pergunta5" value="Ruby">
+                    <label for="p5a"> Ruby</label>
+                     <input type="checkbox" id="p5a" name="pergunta5" value="Java">
+                    <label for="p5a"> java</label>
+               </form>
+          </selection>
+          <!----Pergunta 6 upload de arquivo-->
+          <seletion>
+               <h2>Pergunta 6: faça o upload de um arquivo contendo código HTML</h2>
+               <form>
+                    <input type="file" id="p6" name="Pergunta 6">
+               </form>
+
+          </seletion>
+          <!-----pergunta 7 menu suspenso-->
+          <selection>
+              <h2> Pergunta: 7 selecione o atributo do input que define o seu tipo:</h2>
+               <form>
+                   <select name="pergunta7" id="p7">
+                    <option value="id">id</option>
+                     <option value="type">type</option>
+                     <option value="placeholder">placeholder</option>
+                     </select>
+               </form>
+           
+          </selection>
+              <!----pergunta 8: imagem-->
+              <seletion>
+               <h2>Qual é a imagem a representada pelo logotipo abaixo</h2>
+              <figure>
+                <img src="images (2).jfif"><br>
+               <figcaption> Figura 1, Palanca Negra </figcaption>
+               </figure>
+               <input type="text" id="p8" name="pergunta8" placeholder=" Digite a resposta">
+              </seletion>
+              <section>
+                   <!------Aqui temos tags das tabelas--> 
+               <h2>Pontuação</h2>
+                   <table border="1">
+                         <thead>
+                              <tr>
+                                   <th>
+                                        pontuação
+                                   </th>
+                                   <th>Avaliação</th>
+                              </tr>
+                         </thead>
+                        <tbody>
+                              <tr>
+                              <td>0-2</td>
+                              <td>Não desista! cada tentativa é uma oportunidade de Você aprender</td>
+                               </tr>
+                               <tr>
+                              <td>5-7</td>
+                              <td>Seu conhecimento em programação está satifatório</td>
+                               </tr>
+                               <tr>
+                              <td>8</td>
+                              <td>Perfeito você está muito bem formado sobre programação</td>
+                               </tr>
+                               <tr>
+                         </tbody>
+                         <tfoot>
+                              <td colspan="2">
+                              Boa sorte na proxima!
+                              Estude mais
+                              </td>
+                         </tfoot>     
+                   
+                    </table>
+              </section>
+              <section>
+               <!-----Listas de respostas-->
+                <h2>Verifica as suas respostas</h2>
+                   <details>
+                    <summary>Clique aqui para veres as Respostas quiz</summary>
+                    <ol>
+                         <li>HTML</li>
+                         <LI>DOMINIO</LI>
+                         <li>Ab23!kao8Anmd#</li>
+                         <li>1991</li>
+                         <li>Javascript, Java</li>
+                         <li>Arquivos deve ter extensão .html</li>
+                         <li>type</li>
+                         <li>Arquivo Palanca Negra</li>
+                    </ol>
+                    </details>
+              </section>
+              <!----Formulario-->
+              <section>
+               <h2> Nos dê o seu Feedback</h2>
+                   <form>
+                   <fieldset>
+                    <legend>Informações de Contactos</legend>
+                    <label for="name"> Nome:</label>
+                    <input type="text" id="name" name="name"><br>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email"><br>
+                    <label for="ccomments">Coméntarios:</label><br>
+                    <textarea id="Comentários" rows="4" cols="50" placeholder="Digite aqui os seus Comentários"></textarea>
+                    </fieldset>
+                    <button onclick="alert">Envie o Feedback</button>
+               </form>
+                    
+              </section>
+              
+          </main>
+     <footer>
+          <p class="paragrafo-footer"> &copy Quiz de programadore. Todos os direitos reservados</p>
+          <p class="paragrafo-footer">Para conhecer outros quizzes <a href="sobremim.html" target="_blank">Clique aqui</a></p>
+          
+     </footer>
+     
+</body>
+</html>
